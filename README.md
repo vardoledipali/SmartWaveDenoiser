@@ -37,7 +37,7 @@ SmartWave-Denoiser/
 
 Clone the repository:
 
-git clone https://github.com/yourusername/SmartWave-Denoiser.git
+git clone https://github.com/vardoledipali/SmartWave-Denoiser.git
 
 Move into the project directory:
 
